@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#101418">
+<title>Lucro na Moto</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><h1>Lucro na Moto</h1><button type="button" data-aba="config">Configurações</button></header>
+<nav>
+  <button type="button" data-aba="diario">Diário</button>
+  <button type="button" data-aba="semanal">Semanal</button>
+  <button type="button" data-aba="mensal">Mensal</button>
+  <button type="button" data-aba="lancar">Gastos</button>
+</nav>
+<p id="aviso" role="status" hidden></p>
+<main id="tela"></main>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
